@@ -9,12 +9,12 @@
     * `M.experiment(i).w` - Cell array of symbolic variables for the fraction of the individual mixture    components.
     * `M.experiment(i).mu` - Cell array of parameter µ of the individual mixture components or function of input and symbolic variables. 
     * `M.experiment(i).sigma` - Cell array of parameter µ of the individual mixture components. 
-* Input dependency (optional)
+ * Input dependency (optional)
     * `M.experiment(i).cond.y` - Input value for experimental condition i.
     * `M.experiment(i).cond.e` - Symbolic variable for measurement error.
     * `M.experiment(i).cond.sigma` - Sigma of the distribution of log-normally distributed measurement error.
     * `M.experiment(i).cond.param` - Cell array of symbolic variables contained in input dependency.
-* Data
+ * Data
     * `D{i}.name` - String for the name of dataset of experimental condition i.
     * `D{i}.description` - String for description of the dataset.
     * `D{i}.data.uncensored` - Column vector of uncensored / interval censored measurement values in this dataset.
