@@ -1,7 +1,5 @@
 # MEMO - Multi-experiment mixture MOdeling
-![MEMO](https://github.com/E-M-Geissen/MEMO/blob/master/figs/MEMO_v3.png)
-
-A Matlab Toolbox for multi-experiment mixture model analysis of censored data.
+![MEMO](https://github.com/E-M-Geissen/MEMO/blob/master/figs/MEMO_v9.png)
 
 ## Features
 MEMO is an easy to use software toolbox for the statistical analysis of uncensored and censored single cell data. It can deal with a variety of data types. The subpopulation structure and statistical properties of heterogeneous
