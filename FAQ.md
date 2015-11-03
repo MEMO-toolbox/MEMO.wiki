@@ -28,4 +28,4 @@
  * `performModelSelection.m` - Function selecting the optimal model in terms of the number of subpopulations of the different experimental conditions.
 
 For detailed documentation please see Supplementary Material for 'MEMO - Multi-experiment mixture model analysis
-of censored data'.
+of censored data' and [Implementation Information] (https://github.com/MEMO-toolbox/MEMO/blob/master/doc/MEMO_Implementation_Info.pdf).
