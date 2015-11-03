@@ -1,1 +1,0 @@
-If you use this software in a publication, please cite the following manuscript:
