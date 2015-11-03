@@ -27,4 +27,5 @@
  * `logLikelihoodMM.m` - Function computing the likelihood of the data given a set of parameters for models that specify the distribution of censoring times for right censored data.
  * `performModelSelection.m` - Function selecting the optimal model in terms of the number of subpopulations of the different experimental conditions.
 
-For detailed documentation please see ...
+For detailed documentation please see Supplementary Material for 'MEMO - Multi-experiment mixture model analysis
+of censored data'.
