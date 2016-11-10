@@ -3,7 +3,7 @@
 ![MEMO](https://github.com/E-M-Geissen/MEMO/blob/master/figs/MEMO_v9.png)
 
 ## Features
-MEMO is an easy to use software toolbox for the statistical analysis of uncensored and censored single cell data. It can deal with a variety of data types. The subpopulation structure and statistical properties of heterogeneous
+MEMO is an easy to use software toolbox for the statistical analysis of uncensored and censored single-cell data. It can deal with a variety of data types. The subpopulation structure and statistical properties of heterogeneous
 cell populations are assessed by the application of maximum likelihood inference and hypothesis testing to mixture models. MEMOs key features are
 * support of uncensored, interval and right censored data,
 * symbolic definition and compilation of the mixture models,
